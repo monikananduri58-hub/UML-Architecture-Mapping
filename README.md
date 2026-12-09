@@ -1,1 +1,0 @@
-# UML-Architecture-Mapping
